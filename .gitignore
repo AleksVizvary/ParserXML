@@ -1,0 +1,25 @@
+.DS_Store
+.vscode/
+.idea/
+
+# C/C++ build files
+*.o
+*.out
+*.dSYM/
+build/
+binars/
+
+# local test binaries
+Parser/1_tests/lexer_test
+
+# editor temp files
+tempCodeRunnerFile.cpp
+
+# Local spreadsheet exports and extraction output
+*.xlsx
+*.zip
+unzp/
+/Parser/0_dane/
+/Parser/1_tests/xml/
+/data/
+/Uziper/main
